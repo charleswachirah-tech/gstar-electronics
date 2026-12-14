@@ -1,5 +1,5 @@
 const DB='gstar-electronics-v1',STORE='records';
-let db,records=[],supa=null,cloudUser=null,syncTimer=null,syncing=false;
+let db,records=[],supa=null,cloudUser=null,syncTimer=null,syncing=false,syncQueued=false;
 const seed=[
 ['Fast Charger',150],['Type-C Cable',100],['Normal USB Cable',70],['LED Bulb 5W',50],['LED Bulb 7W',60],['LED Bulb 9W',70],
 ['Rechargeable Bulb 20W',250],['Rechargeable Bulb 30W',300],['Rechargeable Bulb 40W',350],['Rechargeable Bulb 50W',400],
@@ -17,8 +17,9 @@ const uid=()=>crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.rand
 function scheduleCloudSync(){
  clearTimeout(syncTimer);
  syncTimer=setTimeout(()=>{
-  if(navigator.onLine&&supa&&cloudUser&&!syncing)syncNow();
- },1500);
+  if(!navigator.onLine||!supa||!cloudUser)return;
+  if(syncing){syncQueued=true;}else{syncNow();}
+ },1000);
 }
 
 function openDB(){return new Promise((resolve,reject)=>{const r=indexedDB.open(DB,1);r.onupgradeneeded=()=>r.result.createObjectStore(STORE,{keyPath:'id'});r.onsuccess=()=>{db=r.result;resolve()};r.onerror=()=>reject(r.error)})}
@@ -142,8 +143,6 @@ async function deleteSale(id){
   await put({...pr,data:{...pr.data,qty:pr.data.qty+Number(x.qty)},updated_at:new Date().toISOString(),dirty:true});
  }
  await del(id);
- await refresh();
- scheduleCloudSync();
 }
 
 function renderExpenses(){
@@ -286,8 +285,16 @@ function importData(e){
   try{
    let j=JSON.parse(r.result);if(!Array.isArray(j.records))throw Error('Invalid backup');
    if(!confirm('Restore backup? This replaces all current local records.'))return;
+   let existing=await all();
+   let incomingIds=new Set(j.records.map(x=>x.id));
    let tx=db.transaction(STORE,'readwrite'),st=tx.objectStore(STORE);
-   st.clear();j.records.forEach(x=>st.put({...x,dirty:true}));
+   st.clear();
+   for(let old of existing){
+    if(!incomingIds.has(old.id)){
+     st.put({...old,type:'__deleted',data:{},updated_at:new Date().toISOString(),dirty:true});
+    }
+   }
+   j.records.forEach(x=>st.put({...x,updated_at:new Date().toISOString(),dirty:true}));
    tx.oncomplete=()=>{refresh();scheduleCloudSync();alert('Backup restored.')};
   }catch(err){alert('Could not restore: '+err.message)}
  };
@@ -351,12 +358,13 @@ async function cloudLogin(){
 }
 
 async function syncNow(){
- if(syncing)return;
+ if(syncing){syncQueued=true;return;}
  if(!supa||!cloudUser){
   document.getElementById('cloudMsg').textContent='Configure cloud sync and sign in first.';
   return;
  }
  syncing=true;
+ syncQueued=false;
  document.getElementById('cloudMsg').textContent='Syncing…';
  try{
   let local=await all();
@@ -365,28 +373,47 @@ async function syncNow(){
    let payload=pending.map(x=>({id:x.id,user_id:cloudUser.id,type:x.type,data:x.data,updated_at:x.updated_at}));
    let {error}=await supa.from('gstar_records').upsert(payload,{onConflict:'id'});
    if(error)throw error;
-   for(let x of pending)await put({...x,dirty:false});
+   let afterPush=await all();
+   for(let p of pending){
+    let current=afterPush.find(x=>x.id===p.id);
+    if(current&&current.updated_at===p.updated_at){
+     await put({...current,dirty:false});
+    }
+   }
   }
   let {data,error}=await supa.from('gstar_records').select('*').eq('user_id',cloudUser.id);
   if(error)throw error;
+  // Re-read local state AFTER the cloud fetch. `latest` taken earlier is stale:
+  // a Delete tapped while the fetch was in flight would otherwise be overwritten.
   let latest=await all();
-  let tx=db.transaction(STORE,'readwrite'),st=tx.objectStore(STORE);
   for(let x of data||[]){
-   let current=latest.find(y=>y.id===x.id);
-   if(current&&current.type==='__deleted')continue;
+   let fresh=await all();
+   let current=fresh.find(y=>y.id===x.id);
+   // Tombstone or unsynced local edit always wins over the cloud copy.
+   if(current&&(current.type==='__deleted'||current.dirty))continue;
+   // If cloud holds a tombstone, apply it locally too, even if local copy is older.
+   if(x.type==='__deleted'){
+    if(current)await put({...current,type:'__deleted',data:{},updated_at:x.updated_at,dirty:false});
+    else await put({id:x.id,type:'__deleted',data:{},updated_at:x.updated_at,dirty:false});
+    continue;
+   }
    if(!current||new Date(x.updated_at)>new Date(current.updated_at)){
-    st.put({id:x.id,type:x.type,data:x.data,updated_at:x.updated_at,dirty:false});
+    await put({id:x.id,type:x.type,data:x.data,updated_at:x.updated_at,dirty:false});
    }
   }
-  tx.oncomplete=async()=>{
+  {
+   const _done=async()=>{
    await refresh();
    localStorage.setItem('lastSync',new Date().toISOString());
    document.getElementById('lastSync').textContent=new Date().toLocaleString();
    document.getElementById('syncText').textContent='Cloud synced';
    document.getElementById('cloudMsg').textContent='Sync complete. '+(data?.length||0)+' cloud records checked.';
    syncing=false;
+   if(syncQueued)scheduleCloudSync();
   };
-  tx.onerror=()=>{syncing=false;document.getElementById('cloudMsg').textContent='Sync failed: '+tx.error.message};
+  await _done();
+  }
+  // download phase runs as individual puts above, so no tx error handler needed
  }catch(e){
   syncing=false;
   document.getElementById('cloudMsg').textContent='Sync failed: '+e.message+' — local data is safe on this phone.';

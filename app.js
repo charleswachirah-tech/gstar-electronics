@@ -17,7 +17,7 @@ const today=()=>new Date().toISOString().slice(0,10);
 const uid=()=>crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random();
 function openDB(){return new Promise((resolve,reject)=>{const r=indexedDB.open(DB,1);r.onupgradeneeded=()=>r.result.createObjectStore(STORE,{keyPath:'id'});r.onsuccess=()=>{db=r.result;resolve()};r.onerror=()=>reject(r.error)})}
 function put(r){return new Promise((res,rej)=>{const t=db.transaction(STORE,'readwrite');t.objectStore(STORE).put(r);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
-function del(id){return new Promise((res,rej)=>{const t=db.transaction(STORE,'readwrite');t.objectStore(STORE).delete(id);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
+async function del(id){const rows=await all();const old=rows.find(x=>x.id===id);if(!old)return;await put({...old,type:'__deleted',data:{},updated_at:new Date().toISOString(),dirty:true});await refresh()}
 function all(){return new Promise((res,rej)=>{const r=db.transaction(STORE).objectStore(STORE).getAll();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
 async function save(type,data,id){const r={id:id||uid(),type,data,updated_at:new Date().toISOString(),dirty:true};await put(r);await refresh();return r}
 const get=(type)=>records.filter(x=>x.type===type).map(x=>({...x.data,_id:x.id}));

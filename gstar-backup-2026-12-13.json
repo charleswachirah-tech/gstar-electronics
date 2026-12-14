@@ -1,0 +1,2452 @@
+{
+  "app": "GSTAR ELECTRONICS",
+  "version": 1,
+  "exported": "2026-12-13T22:27:31.703Z",
+  "records": [
+    {
+      "id": "00b2e6d7-b794-45cd-8e39-64e0006405c1",
+      "type": "purchase",
+      "data": {
+        "productName": "Phone bid ring -key holder",
+        "qty": 1,
+        "buy": 50,
+        "total": 50,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T12:10:23.557Z",
+      "dirty": true
+    },
+    {
+      "id": "00e49690-2355-400c-81db-0ac041035f0b",
+      "type": "product",
+      "data": {
+        "name": "Screen protectors -Privacy ceramic",
+        "buy": 60,
+        "sell": 200,
+        "qty": 6,
+        "low": 3
+      },
+      "updated_at": "2026-12-13T12:16:19.401Z",
+      "dirty": true
+    },
+    {
+      "id": "01108271-8962-43df-8ccd-53c1d9e24b51",
+      "type": "product",
+      "data": {
+        "name": "HDMI",
+        "buy": 100,
+        "sell": 250,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:14:10.066Z",
+      "dirty": true
+    },
+    {
+      "id": "01e2c75c-fec1-48f0-8e59-4b288ef03c63",
+      "type": "purchase",
+      "data": {
+        "productName": "Header -GMA",
+        "qty": 1,
+        "buy": 150,
+        "total": 150,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T12:01:49.006Z",
+      "dirty": true
+    },
+    {
+      "id": "04defe2f-f9f3-49fc-9502-f557449668f7",
+      "type": "product",
+      "data": {
+        "name": "Flash Disk -32GB",
+        "buy": 600,
+        "sell": 1150,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:03:18.900Z",
+      "dirty": true
+    },
+    {
+      "id": "09667ef2-71b9-4038-adf9-73d16197d27e",
+      "type": "product",
+      "data": {
+        "name": "Battery -Kababe",
+        "buy": 50,
+        "sell": 150,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T12:11:29.959Z",
+      "dirty": true
+    },
+    {
+      "id": "09bb3368-9b12-4b03-a531-0682bb2d4c44",
+      "type": "product",
+      "data": {
+        "name": "Charger -Bewa",
+        "buy": 350,
+        "sell": 600,
+        "qty": 1,
+        "low": 0
+      },
+      "updated_at": "2026-12-13T08:48:19.366Z",
+      "dirty": true
+    },
+    {
+      "id": "09e7ad76-1558-4bdc-9f6d-93f4c0170f84",
+      "type": "product",
+      "data": {
+        "name": "Phone bid ring -key holder",
+        "buy": 50,
+        "sell": 150,
+        "qty": 4,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T12:10:48.791Z",
+      "dirty": true
+    },
+    {
+      "id": "0a23e983-3256-426f-86bb-63b50ce3a65e",
+      "type": "sale",
+      "data": {
+        "productId": "6a40cc81-353a-4568-ae1d-3fbfa2c9ac87",
+        "productName": "Cable Type C fast",
+        "qty": 1,
+        "price": 200,
+        "cost": 100,
+        "total": 200,
+        "profit": 100,
+        "payment": "M-Pesa",
+        "date": "2026-12-13",
+        "created": "2026-12-13T13:41:59.894Z"
+      },
+      "updated_at": "2026-12-13T13:41:59.894Z",
+      "dirty": true
+    },
+    {
+      "id": "0abf6ab3-90fe-4fa4-aae3-724a5cd249b2",
+      "type": "sale",
+      "data": {
+        "productId": "4469d264-77c6-4639-a4b0-27f170f275cf",
+        "productName": "Screen protector- OG Glass",
+        "qty": 11,
+        "price": 100,
+        "cost": 20,
+        "total": 1100,
+        "profit": 880,
+        "payment": "M-Pesa",
+        "date": "2026-12-04",
+        "created": "2026-12-13T11:48:54.709Z"
+      },
+      "updated_at": "2026-12-13T11:48:54.710Z",
+      "dirty": true
+    },
+    {
+      "id": "0be9604a-7111-4818-bf1f-2fd08900ad71",
+      "type": "product",
+      "data": {
+        "name": "Flash Disk -16GB",
+        "buy": 400,
+        "sell": 950,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:03:51.993Z",
+      "dirty": true
+    },
+    {
+      "id": "0c1780b1-e26f-478a-9611-9bb8dc7ada6f",
+      "type": "product",
+      "data": {
+        "name": "Tape measure 7.5m",
+        "buy": 200,
+        "sell": 350,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:21:37.583Z",
+      "dirty": true
+    },
+    {
+      "id": "0de27af3-8fdd-4617-b4dc-2cb2c8c7d127",
+      "type": "product",
+      "data": {
+        "name": "Extension Marken -USB",
+        "buy": 400,
+        "sell": 650,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:50:50.746Z",
+      "dirty": true
+    },
+    {
+      "id": "1211efc5-bc2a-4978-9ad5-65ff98febcef",
+      "type": "product",
+      "data": {
+        "name": "Socket breaker -Double pole",
+        "buy": 230,
+        "sell": 450,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:34:33.299Z",
+      "dirty": true
+    },
+    {
+      "id": "123d985d-121c-489d-a353-2de8c76df379",
+      "type": "purchase",
+      "data": {
+        "productName": "Cover Fancy",
+        "qty": 1,
+        "buy": 130,
+        "total": 130,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T11:40:11.512Z",
+      "dirty": true
+    },
+    {
+      "id": "134e66f6-937f-4232-83c0-d970aad39302",
+      "type": "purchase",
+      "data": {
+        "productName": "Battery -Kababe",
+        "qty": 1,
+        "buy": 50,
+        "total": 50,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T12:11:14.591Z",
+      "dirty": true
+    },
+    {
+      "id": "14db1cb0-07e7-4f26-8821-422239060d43",
+      "type": "sale",
+      "data": {
+        "productId": "d1a51d4c-cdd8-4c94-a6c8-e28e6f725351",
+        "productName": "Cover Fancy",
+        "qty": 2,
+        "price": 350,
+        "cost": 130,
+        "total": 700,
+        "profit": 440,
+        "payment": "M-Pesa",
+        "date": "2026-12-02",
+        "created": "2026-12-13T11:44:18.481Z"
+      },
+      "updated_at": "2026-12-13T11:44:18.481Z",
+      "dirty": true
+    },
+    {
+      "id": "150ad19e-9d47-44ef-889a-b59d01f9aeb8",
+      "type": "product",
+      "data": {
+        "name": "Padlock Yongei Big",
+        "buy": 100,
+        "sell": 250,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:59:13.289Z",
+      "dirty": true
+    },
+    {
+      "id": "156ee9b2-3e0c-4130-9518-f376b525d676",
+      "type": "product",
+      "data": {
+        "name": "Burner -Ogaz/primax",
+        "buy": 100,
+        "sell": 200,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T11:32:34.542Z",
+      "dirty": true
+    },
+    {
+      "id": "172332b7-2808-483d-ad35-f392e5252097",
+      "type": "product",
+      "data": {
+        "name": "Flash Disk-4GB",
+        "buy": 280,
+        "sell": 550,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:05:03.497Z",
+      "dirty": true
+    },
+    {
+      "id": "172c2b46-d599-48e5-b495-776dea70cc67",
+      "type": "product",
+      "data": {
+        "name": "Water Heater -medium",
+        "buy": 130,
+        "sell": 250,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:51:52.382Z",
+      "dirty": true
+    },
+    {
+      "id": "17fb16b4-d6f3-41ed-9772-621348df9cf0",
+      "type": "sale",
+      "data": {
+        "productId": "4469d264-77c6-4639-a4b0-27f170f275cf",
+        "productName": "Screen protector- OG Glass",
+        "qty": 1,
+        "price": 100,
+        "cost": 20,
+        "total": 100,
+        "profit": 80,
+        "payment": "M-Pesa",
+        "date": "2026-12-13",
+        "created": "2026-12-13T11:33:37.859Z"
+      },
+      "updated_at": "2026-12-13T11:33:37.860Z",
+      "dirty": true
+    },
+    {
+      "id": "18f82b14-6a62-40e5-8060-68e99258d3fd",
+      "type": "product",
+      "data": {
+        "name": "Bulb- 5w normal",
+        "buy": 50,
+        "sell": 100,
+        "qty": 2,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T11:32:52.373Z",
+      "dirty": true
+    },
+    {
+      "id": "1b6d5ac2-e300-4917-8d93-3797e1e85538",
+      "type": "product",
+      "data": {
+        "name": "Bulb -30w Normal",
+        "buy": 250,
+        "sell": 350,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:28:54.633Z",
+      "dirty": true
+    },
+    {
+      "id": "1de1715c-c629-40c9-be28-e7f9293a8ff8",
+      "type": "product",
+      "data": {
+        "name": "Battery -AAA",
+        "buy": 10,
+        "sell": 40,
+        "qty": 30,
+        "low": 15
+      },
+      "updated_at": "2026-12-13T09:24:51.946Z",
+      "dirty": true
+    },
+    {
+      "id": "214ea775-af36-4616-b154-5723a7e16b4c",
+      "type": "product",
+      "data": {
+        "name": "Tape-Globe",
+        "buy": 20,
+        "sell": 50,
+        "qty": 8,
+        "low": 3
+      },
+      "updated_at": "2026-12-13T11:34:35.530Z",
+      "dirty": true
+    },
+    {
+      "id": "21d034d0-3864-4a3f-a6c8-32e9b9daf331",
+      "type": "product",
+      "data": {
+        "name": "Earphone -Celebrat",
+        "buy": 100,
+        "sell": 250,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:20:08.421Z",
+      "dirty": true
+    },
+    {
+      "id": "23c966ae-f201-4789-b4bc-83093df6a860",
+      "type": "product",
+      "data": {
+        "name": "Surge protector -Fridge guard",
+        "buy": 350,
+        "sell": 500,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:53:51.881Z",
+      "dirty": true
+    },
+    {
+      "id": "24ab250b-0057-4733-b517-0f68ebf6088f",
+      "type": "product",
+      "data": {
+        "name": "Top plug -white",
+        "buy": 30,
+        "sell": 80,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T11:54:48.859Z",
+      "dirty": true
+    },
+    {
+      "id": "24ad76ed-a1ae-4ae8-8ceb-080b42911426",
+      "type": "sale",
+      "data": {
+        "productId": "214ea775-af36-4616-b154-5723a7e16b4c",
+        "productName": "Tape-Globe",
+        "qty": 2,
+        "price": 100,
+        "cost": 20,
+        "total": 200,
+        "profit": 160,
+        "payment": "M-Pesa",
+        "date": "2026-12-01",
+        "created": "2026-12-13T11:34:35.612Z"
+      },
+      "updated_at": "2026-12-13T11:34:35.612Z",
+      "dirty": true
+    },
+    {
+      "id": "274eeede-454c-4abc-be79-dd644895a418",
+      "type": "sale",
+      "data": {
+        "productId": "00e49690-2355-400c-81db-0ac041035f0b",
+        "productName": "Screen protectors -Privacy ceramic",
+        "qty": 3,
+        "price": 200,
+        "cost": 60,
+        "total": 600,
+        "profit": 420,
+        "payment": "M-Pesa",
+        "date": "2026-12-09",
+        "created": "2026-12-13T12:05:25.180Z"
+      },
+      "updated_at": "2026-12-13T12:16:19.422Z",
+      "dirty": true
+    },
+    {
+      "id": "278b608d-9376-4d6f-996d-44f94f10803f",
+      "type": "product",
+      "data": {
+        "name": "Power King-4way",
+        "buy": 200,
+        "sell": 400,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:47:54.876Z",
+      "dirty": true
+    },
+    {
+      "id": "2976c471-9b2e-4988-a43e-5741c4f40e4c",
+      "type": "product",
+      "data": {
+        "name": "Earpod-E6S",
+        "buy": 280,
+        "sell": 500,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:46:37.264Z",
+      "dirty": true
+    },
+    {
+      "id": "2a158288-8707-4762-a946-81f4ad1d107e",
+      "type": "product",
+      "data": {
+        "name": "Header - Infinix/round",
+        "buy": 100,
+        "sell": 250,
+        "qty": 4,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:55:21.795Z",
+      "dirty": true
+    },
+    {
+      "id": "2ac135ef-806f-4dfb-868c-596e38d6aa5b",
+      "type": "sale",
+      "data": {
+        "productId": "ca70290c-39e7-4261-aab6-7d4389bae338",
+        "productName": "Ethernet cable",
+        "qty": 6,
+        "price": 30,
+        "cost": 20,
+        "total": 180,
+        "profit": 60,
+        "payment": "M-Pesa",
+        "date": "2026-12-12",
+        "created": "2026-12-13T12:08:06.001Z"
+      },
+      "updated_at": "2026-12-13T12:08:06.001Z",
+      "dirty": true
+    },
+    {
+      "id": "2c036d07-9666-4778-bcaf-41ccd975972d",
+      "type": "product",
+      "data": {
+        "name": "Padlock -Bag",
+        "buy": 50,
+        "sell": 80,
+        "qty": 7,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T10:05:54.172Z",
+      "dirty": true
+    },
+    {
+      "id": "2cc2710f-a063-4648-8474-a241a38c8d00",
+      "type": "product",
+      "data": {
+        "name": "Tape measure 5M",
+        "buy": 150,
+        "sell": 200,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:22:09.906Z",
+      "dirty": true
+    },
+    {
+      "id": "2f4fcfd5-5d03-4cff-9a0f-4ea6028d84f2",
+      "type": "sale",
+      "data": {
+        "productId": "d1a51d4c-cdd8-4c94-a6c8-e28e6f725351",
+        "productName": "Cover Fancy",
+        "qty": 1,
+        "price": 380,
+        "cost": 130,
+        "total": 380,
+        "profit": 250,
+        "payment": "M-Pesa",
+        "date": "2026-12-01",
+        "created": "2026-12-13T11:43:12.838Z"
+      },
+      "updated_at": "2026-12-13T11:43:12.838Z",
+      "dirty": true
+    },
+    {
+      "id": "2f772b23-bfdc-423e-9472-63e3299709c1",
+      "type": "product",
+      "data": {
+        "name": "Bulb hold-Big",
+        "buy": 50,
+        "sell": 100,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:36:14.348Z",
+      "dirty": true
+    },
+    {
+      "id": "3051f8c0-3e30-4589-aea7-e79e153944ad",
+      "type": "product",
+      "data": {
+        "name": "Padlock-Mindy 50mm",
+        "buy": 500,
+        "sell": 750,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:56:09.627Z",
+      "dirty": true
+    },
+    {
+      "id": "30e17a6e-293a-408a-b2be-05b57d1288eb",
+      "type": "product",
+      "data": {
+        "name": "Earpod -pro 3 color",
+        "buy": 200,
+        "sell": 350,
+        "qty": 0,
+        "low": 0
+      },
+      "updated_at": "2026-12-13T12:13:50.268Z",
+      "dirty": true
+    },
+    {
+      "id": "33631a5f-c97a-456e-9aac-4e25d19a56ed",
+      "type": "purchase",
+      "data": {
+        "productName": "Screen protectors -Privacy ceramic",
+        "qty": 3,
+        "buy": 60,
+        "total": 180,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T12:05:04.850Z",
+      "dirty": true
+    },
+    {
+      "id": "338eed0c-1c73-4b49-a54e-160dca5b4b15",
+      "type": "product",
+      "data": {
+        "name": "Bluetooth speaker Hepu-Big",
+        "buy": 1000,
+        "sell": 1550,
+        "qty": 1,
+        "low": 0
+      },
+      "updated_at": "2026-12-13T07:50:18.985Z",
+      "dirty": true
+    },
+    {
+      "id": "37bdd3bc-342b-4057-8d55-a0e68da10541",
+      "type": "product",
+      "data": {
+        "name": "Bluetooth speaker OIEN-Medium",
+        "buy": 450,
+        "sell": 850,
+        "qty": 1,
+        "low": 0
+      },
+      "updated_at": "2026-12-13T07:51:18.096Z",
+      "dirty": true
+    },
+    {
+      "id": "37e4c04b-b788-474a-9008-9b31153ffa38",
+      "type": "product",
+      "data": {
+        "name": "Cable C to C",
+        "buy": 100,
+        "sell": 200,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:58:07.789Z",
+      "dirty": true
+    },
+    {
+      "id": "39005c9a-28f2-43ee-87ec-142def11a064",
+      "type": "product",
+      "data": {
+        "name": "Padlock -Mindy 40mm",
+        "buy": 420,
+        "sell": 650,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:56:40.476Z",
+      "dirty": true
+    },
+    {
+      "id": "3970aa23-d75f-4f0c-a1b2-ee2f1c401953",
+      "type": "product",
+      "data": {
+        "name": "Megaphone",
+        "buy": 700,
+        "sell": 1000,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:06:20.379Z",
+      "dirty": true
+    },
+    {
+      "id": "39d342ef-3e6a-48ad-8fce-1c6ef3e833fb",
+      "type": "purchase",
+      "data": {
+        "productName": "RJ45",
+        "qty": 2,
+        "buy": 5,
+        "total": 10,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T12:08:24.916Z",
+      "dirty": true
+    },
+    {
+      "id": "3fd5b0b4-3580-4416-a036-a1da49c3b057",
+      "type": "product",
+      "data": {
+        "name": "Tape measure 3M",
+        "buy": 80,
+        "sell": 120,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:22:43.046Z",
+      "dirty": true
+    },
+    {
+      "id": "403f0fb2-b412-4695-b06c-d4539d44829d",
+      "type": "product",
+      "data": {
+        "name": "Audio cables",
+        "buy": 30,
+        "sell": 100,
+        "qty": 14,
+        "low": 5
+      },
+      "updated_at": "2026-12-13T11:34:56.965Z",
+      "dirty": true
+    },
+    {
+      "id": "425e0c6a-36dc-46b9-be32-163a91e76311",
+      "type": "product",
+      "data": {
+        "name": "Extension Caston -4way",
+        "buy": 220,
+        "sell": 450,
+        "qty": 4,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:48:30.341Z",
+      "dirty": true
+    },
+    {
+      "id": "428a743c-b08a-4fb1-971d-d5db8ce572ba",
+      "type": "product",
+      "data": {
+        "name": "Aerial Jack",
+        "buy": 10,
+        "sell": 50,
+        "qty": 15,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T10:17:55.341Z",
+      "dirty": true
+    },
+    {
+      "id": "432b0791-7889-4377-a461-86d799561e73",
+      "type": "sale",
+      "data": {
+        "productId": "7567f45a-ae88-4223-abdf-00c15d02f54a",
+        "productName": "Cable Type C",
+        "qty": 1,
+        "price": 150,
+        "cost": 50,
+        "total": 150,
+        "profit": 100,
+        "payment": "M-Pesa",
+        "date": "2026-12-10",
+        "created": "2026-12-13T11:56:05.120Z"
+      },
+      "updated_at": "2026-12-13T12:15:44.782Z",
+      "dirty": true
+    },
+    {
+      "id": "437d0091-8b47-423a-8026-83cd677e2d23",
+      "type": "product",
+      "data": {
+        "name": "2 Ngang",
+        "buy": 65,
+        "sell": 120,
+        "qty": 2,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T09:43:00.946Z",
+      "dirty": true
+    },
+    {
+      "id": "4432c1b5-1223-45c7-857f-744b697db46e",
+      "type": "product",
+      "data": {
+        "name": "Gas Rail",
+        "buy": 190,
+        "sell": 300,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:10:04.885Z",
+      "dirty": true
+    },
+    {
+      "id": "4469d264-77c6-4639-a4b0-27f170f275cf",
+      "type": "product",
+      "data": {
+        "name": "Screen protector- OG Glass",
+        "buy": 20,
+        "sell": 100,
+        "qty": 47,
+        "low": 30
+      },
+      "updated_at": "2026-12-13T14:24:34.774Z",
+      "dirty": true
+    },
+    {
+      "id": "46df2edb-0f70-4f87-939f-a48f279d8f5c",
+      "type": "product",
+      "data": {
+        "name": "Padlock YK 50MM",
+        "buy": 150,
+        "sell": 350,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:57:42.011Z",
+      "dirty": true
+    },
+    {
+      "id": "481c9852-6361-4731-96b2-42efbc4859e5",
+      "type": "product",
+      "data": {
+        "name": "Rechargeable bulb -40w",
+        "buy": 350,
+        "sell": 550,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:32:31.792Z",
+      "dirty": true
+    },
+    {
+      "id": "4921f66c-29e4-403d-9537-b817d62f8960",
+      "type": "product",
+      "data": {
+        "name": "TV mount-small",
+        "buy": 150,
+        "sell": 300,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:13:40.775Z",
+      "dirty": true
+    },
+    {
+      "id": "4d5529d6-267d-459a-9ea6-88398eed2047",
+      "type": "product",
+      "data": {
+        "name": "Rechargeable bulb -50w",
+        "buy": 400,
+        "sell": 650,
+        "qty": 2,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T09:33:10.096Z",
+      "dirty": true
+    },
+    {
+      "id": "4e3d110e-e0ee-49e0-9515-e8790399c130",
+      "type": "purchase",
+      "data": {
+        "productName": "Padlock Yongei Medium",
+        "qty": 1,
+        "buy": 100,
+        "total": 100,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T12:55:26.242Z",
+      "dirty": true
+    },
+    {
+      "id": "4f0f7247-9bab-4e26-97de-589bde4f1dab",
+      "type": "product",
+      "data": {
+        "name": "Gas regulator -Cosco",
+        "buy": 300,
+        "sell": 450,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:08:52.522Z",
+      "dirty": true
+    },
+    {
+      "id": "545ed9a0-dde5-4e7f-8d2b-51238a5a0c2e",
+      "type": "product",
+      "data": {
+        "name": "Cable -iphone",
+        "buy": 100,
+        "sell": 200,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:59:13.049Z",
+      "dirty": true
+    },
+    {
+      "id": "55b2863d-7ab3-4f64-b115-6ccca5e61dd8",
+      "type": "product",
+      "data": {
+        "name": "Padlock Yongei smallest",
+        "buy": 60,
+        "sell": 120,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:00:26.374Z",
+      "dirty": true
+    },
+    {
+      "id": "567c1a00-cbf4-4874-a274-930425edd4ae",
+      "type": "product",
+      "data": {
+        "name": "Extension -Black",
+        "buy": 100,
+        "sell": 200,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:45:35.439Z",
+      "dirty": true
+    },
+    {
+      "id": "567f8abf-79e4-40d5-ad9f-4e9425f1edf9",
+      "type": "product",
+      "data": {
+        "name": "Bed switch",
+        "buy": 65,
+        "sell": 120,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:44:58.857Z",
+      "dirty": true
+    },
+    {
+      "id": "577b9852-b2d6-4c93-b03c-ba2f6e030c4f",
+      "type": "purchase",
+      "data": {
+        "productName": "Screen protector- OG Glass",
+        "qty": 12,
+        "buy": 20,
+        "total": 240,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T11:48:16.550Z",
+      "dirty": true
+    },
+    {
+      "id": "58f158e4-fb2e-4627-aad1-f47c1c97e2d2",
+      "type": "product",
+      "data": {
+        "name": "Coil",
+        "buy": 150,
+        "sell": 250,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:20:37.250Z",
+      "dirty": true
+    },
+    {
+      "id": "59680a83-db62-4262-b792-b85453db6c8e",
+      "type": "product",
+      "data": {
+        "name": "Rechargeable bulb -30w",
+        "buy": 300,
+        "sell": 450,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:32:10.921Z",
+      "dirty": true
+    },
+    {
+      "id": "5a1002d1-8d0e-48d9-b64f-7f346400adbd",
+      "type": "purchase",
+      "data": {
+        "productName": "Cover silicon -Silicon",
+        "qty": 2,
+        "buy": 50,
+        "total": 100,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T11:45:23.728Z",
+      "dirty": true
+    },
+    {
+      "id": "5e14d755-c79b-404f-9894-5225d979462d",
+      "type": "product",
+      "data": {
+        "name": "Plungers",
+        "buy": 300,
+        "sell": 450,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:23:11.869Z",
+      "dirty": true
+    },
+    {
+      "id": "5e8cf125-5ca3-4f47-b3ec-f53f10177745",
+      "type": "product",
+      "data": {
+        "name": "Cable Nomal-fast",
+        "buy": 100,
+        "sell": 200,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:57:40.152Z",
+      "dirty": true
+    },
+    {
+      "id": "5eaaf7dd-d5b8-4112-960e-e8771d3bb858",
+      "type": "product",
+      "data": {
+        "name": "Charger-Tecno",
+        "buy": 100,
+        "sell": 250,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:52:02.193Z",
+      "dirty": true
+    },
+    {
+      "id": "6102a78c-2813-4dfb-a9ab-e8ad7eafe999",
+      "type": "purchase",
+      "data": {
+        "productName": "Cable Type C",
+        "qty": 1,
+        "buy": 50,
+        "total": 50,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T11:55:42.661Z",
+      "dirty": true
+    },
+    {
+      "id": "624d4489-7388-47ea-bf07-fe9e646d6de7",
+      "type": "product",
+      "data": {
+        "name": "Charger -ABJ",
+        "buy": 100,
+        "sell": 250,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:52:52.371Z",
+      "dirty": true
+    },
+    {
+      "id": "63401a09-0e14-46ab-945a-30c4b330fa2c",
+      "type": "product",
+      "data": {
+        "name": "RJ45",
+        "buy": 5,
+        "sell": 10,
+        "qty": 12,
+        "low": 4
+      },
+      "updated_at": "2026-12-13T12:16:27.578Z",
+      "dirty": true
+    },
+    {
+      "id": "63cea1e8-6733-431e-9d32-49d05393dbc4",
+      "type": "purchase",
+      "data": {
+        "productName": "Double socket",
+        "qty": 1,
+        "buy": 150,
+        "total": 150,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T12:00:00.223Z",
+      "dirty": true
+    },
+    {
+      "id": "648ab5fc-bf60-418b-8620-6bb597b9b73f",
+      "type": "sale",
+      "data": {
+        "productId": "9525a724-fc9d-4846-b2e2-69859abd200d",
+        "productName": "Cable Normal",
+        "qty": 1,
+        "price": 150,
+        "cost": 50,
+        "total": 150,
+        "profit": 100,
+        "payment": "M-Pesa",
+        "date": "2026-12-06",
+        "created": "2026-12-13T11:51:08.749Z"
+      },
+      "updated_at": "2026-12-13T11:51:08.749Z",
+      "dirty": true
+    },
+    {
+      "id": "65d8c2d1-b7a4-456f-9736-7358bb681d8c",
+      "type": "sale",
+      "data": {
+        "productId": "767affd9-9ae2-4c78-9dae-cdb81d26ed16",
+        "productName": "Wire-Blue",
+        "qty": 5,
+        "price": 30,
+        "cost": 20,
+        "total": 150,
+        "profit": 50,
+        "payment": "M-Pesa",
+        "date": "2026-12-11",
+        "created": "2026-12-13T12:07:11.323Z"
+      },
+      "updated_at": "2026-12-13T12:07:11.323Z",
+      "dirty": true
+    },
+    {
+      "id": "669ed65f-2ee8-4627-9d95-08b461ee2f45",
+      "type": "product",
+      "data": {
+        "name": "Header -GMA",
+        "buy": 150,
+        "sell": 350,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T12:02:31.575Z",
+      "dirty": true
+    },
+    {
+      "id": "68cedf94-665d-4964-a785-644fb0a93620",
+      "type": "sale",
+      "data": {
+        "productId": "09667ef2-71b9-4038-adf9-73d16197d27e",
+        "productName": "Battery -Kababe",
+        "qty": 1,
+        "price": 150,
+        "cost": 50,
+        "total": 150,
+        "profit": 100,
+        "payment": "M-Pesa",
+        "date": "2026-12-13",
+        "created": "2026-12-13T11:33:12.045Z"
+      },
+      "updated_at": "2026-12-13T11:33:12.045Z",
+      "dirty": true
+    },
+    {
+      "id": "6a20c739-ea0b-4ea7-a043-0bd63cb5da12",
+      "type": "product",
+      "data": {
+        "name": "Extension Higtop -5way",
+        "buy": 200,
+        "sell": 350,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:50:04.610Z",
+      "dirty": true
+    },
+    {
+      "id": "6a40cc81-353a-4568-ae1d-3fbfa2c9ac87",
+      "type": "product",
+      "data": {
+        "name": "Cable Type C fast",
+        "buy": 100,
+        "sell": 200,
+        "qty": 0,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T13:41:59.763Z",
+      "dirty": true
+    },
+    {
+      "id": "6c48bd07-0e2f-4688-914f-217d2f0cec1c",
+      "type": "product",
+      "data": {
+        "name": "Padlock Black /orange-Medium",
+        "buy": 80,
+        "sell": 150,
+        "qty": 5,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T10:03:03.320Z",
+      "dirty": true
+    },
+    {
+      "id": "6d5ef74f-fde3-4661-a980-1b01e4034e3f",
+      "type": "product",
+      "data": {
+        "name": "Padlock Black/blue -small",
+        "buy": 60,
+        "sell": 100,
+        "qty": 9,
+        "low": 5
+      },
+      "updated_at": "2026-12-13T10:03:38.100Z",
+      "dirty": true
+    },
+    {
+      "id": "6dad57ac-3baa-4c35-88ec-7534fba752a7",
+      "type": "purchase",
+      "data": {
+        "productName": "Cover silicon -Silicon",
+        "qty": 1,
+        "buy": 50,
+        "total": 50,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T11:45:51.182Z",
+      "dirty": true
+    },
+    {
+      "id": "6e27e175-c122-4fa6-a183-0242a0df5433",
+      "type": "purchase",
+      "data": {
+        "productName": "Charger GMA-PD120/PDUSB",
+        "qty": 1,
+        "buy": 200,
+        "total": 200,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T12:03:30.871Z",
+      "dirty": true
+    },
+    {
+      "id": "71628f2d-90fd-4a2a-9860-27fec8b5939e",
+      "type": "product",
+      "data": {
+        "name": "Rechargeable bulb -20w",
+        "buy": 250,
+        "sell": 350,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:31:34.168Z",
+      "dirty": true
+    },
+    {
+      "id": "7399bc22-42de-465c-a783-0d22b3b3206d",
+      "type": "product",
+      "data": {
+        "name": "Super glue -smal",
+        "buy": 10,
+        "sell": 30,
+        "qty": 8,
+        "low": 4
+      },
+      "updated_at": "2026-12-13T10:19:44.484Z",
+      "dirty": true
+    },
+    {
+      "id": "73f02ef1-dc26-4702-95e9-b24f40ec46de",
+      "type": "product",
+      "data": {
+        "name": "Single Socket plug-white",
+        "buy": 20,
+        "sell": 50,
+        "qty": 6,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T09:41:21.164Z",
+      "dirty": true
+    },
+    {
+      "id": "7434bf7f-df69-4660-9a54-2f7a11104151",
+      "type": "sale",
+      "data": {
+        "productId": "7dce4a2d-35ba-4164-a46f-d530461beaaf",
+        "productName": "Top plug-Black",
+        "qty": 2,
+        "price": 100,
+        "cost": 50,
+        "total": 200,
+        "profit": 100,
+        "payment": "M-Pesa",
+        "date": "2026-12-08",
+        "created": "2026-12-13T11:52:24.401Z"
+      },
+      "updated_at": "2026-12-13T11:53:50.447Z",
+      "dirty": true
+    },
+    {
+      "id": "7567f45a-ae88-4223-abdf-00c15d02f54a",
+      "type": "product",
+      "data": {
+        "name": "Cable Type C",
+        "buy": 50,
+        "sell": 150,
+        "qty": 7,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T12:15:44.773Z",
+      "dirty": true
+    },
+    {
+      "id": "767affd9-9ae2-4c78-9dae-cdb81d26ed16",
+      "type": "product",
+      "data": {
+        "name": "Wire-Blue",
+        "buy": 20,
+        "sell": 30,
+        "qty": 6,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T12:07:11.277Z",
+      "dirty": true
+    },
+    {
+      "id": "76f813b0-af10-4dad-b450-17e4afaaac94",
+      "type": "sale",
+      "data": {
+        "productId": "09667ef2-71b9-4038-adf9-73d16197d27e",
+        "productName": "Battery -Kababe",
+        "qty": 1,
+        "price": 150,
+        "cost": 50,
+        "total": 150,
+        "profit": 100,
+        "payment": "Cash",
+        "date": "2026-12-12",
+        "created": "2026-12-13T12:11:29.998Z"
+      },
+      "updated_at": "2026-12-13T12:11:29.998Z",
+      "dirty": true
+    },
+    {
+      "id": "7971e13b-2bb5-44eb-89ac-75edfc9511fc",
+      "type": "product",
+      "data": {
+        "name": "Padlock -Rolinson-50mm",
+        "buy": 210,
+        "sell": 400,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:58:31.191Z",
+      "dirty": true
+    },
+    {
+      "id": "7a2ab0ae-ecaf-4897-9334-9b0d6f4dc2d5",
+      "type": "sale",
+      "data": {
+        "productId": "18f82b14-6a62-40e5-8060-68e99258d3fd",
+        "productName": "Bulb- 5w normal",
+        "qty": 1,
+        "price": 70,
+        "cost": 50,
+        "total": 70,
+        "profit": 20,
+        "payment": "M-Pesa",
+        "date": "2026-12-13",
+        "created": "2026-12-13T11:32:52.431Z"
+      },
+      "updated_at": "2026-12-13T11:32:52.431Z",
+      "dirty": true
+    },
+    {
+      "id": "7bf04175-7d50-429e-b9e2-a5d163888dc9",
+      "type": "sale",
+      "data": {
+        "productId": "ff0599f1-bb5c-46c0-a2c8-458d8d303a4e",
+        "productName": "Cover silicon -Silicon",
+        "qty": 1,
+        "price": 200,
+        "cost": 50,
+        "total": 200,
+        "profit": 150,
+        "payment": "M-Pesa",
+        "date": "2026-12-13",
+        "created": "2026-12-13T15:30:13.448Z"
+      },
+      "updated_at": "2026-12-13T15:30:13.448Z",
+      "dirty": true
+    },
+    {
+      "id": "7dce4a2d-35ba-4164-a46f-d530461beaaf",
+      "type": "product",
+      "data": {
+        "name": "Top plug-Black",
+        "buy": 50,
+        "sell": 100,
+        "qty": 0,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T11:53:50.431Z",
+      "dirty": true
+    },
+    {
+      "id": "7f0ded81-3a49-424c-96fd-a51e2482102c",
+      "type": "product",
+      "data": {
+        "name": "Universal charger",
+        "buy": 50,
+        "sell": 150,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:18:35.978Z",
+      "dirty": true
+    },
+    {
+      "id": "8bff202b-a702-4577-88f4-8e7aa08c4715",
+      "type": "product",
+      "data": {
+        "name": "Bluetooth speaker-Deep Base small",
+        "buy": 450,
+        "sell": 750,
+        "qty": 1,
+        "low": 0
+      },
+      "updated_at": "2026-12-13T08:40:50.956Z",
+      "dirty": true
+    },
+    {
+      "id": "93e81524-7296-40a5-9a53-fa51dc916ac5",
+      "type": "product",
+      "data": {
+        "name": "Charger - Itel/oraimo",
+        "buy": 100,
+        "sell": 200,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:53:50.836Z",
+      "dirty": true
+    },
+    {
+      "id": "94cb30d6-98ca-454c-ae77-19e26594cd71",
+      "type": "product",
+      "data": {
+        "name": "Burner -Linelix",
+        "buy": 150,
+        "sell": 250,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:07:19.561Z",
+      "dirty": true
+    },
+    {
+      "id": "9525a724-fc9d-4846-b2e2-69859abd200d",
+      "type": "product",
+      "data": {
+        "name": "Cable Normal",
+        "buy": 50,
+        "sell": 150,
+        "qty": 5,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T11:51:08.670Z",
+      "dirty": true
+    },
+    {
+      "id": "96abb96b-9fe9-4a1d-ac01-0ce756e3db80",
+      "type": "sale",
+      "data": {
+        "productId": "db5aa3d3-d431-41b3-b31b-1964b8d023f4",
+        "productName": "Double socket",
+        "qty": 1,
+        "price": 300,
+        "cost": 150,
+        "total": 300,
+        "profit": 150,
+        "payment": "Cash",
+        "date": "2026-12-10",
+        "created": "2026-12-13T12:00:24.581Z"
+      },
+      "updated_at": "2026-12-13T12:00:24.581Z",
+      "dirty": true
+    },
+    {
+      "id": "992f9987-4c5e-45aa-9c86-c1453f9eeba6",
+      "type": "product",
+      "data": {
+        "name": "Earphone small",
+        "buy": 40,
+        "sell": 100,
+        "qty": 8,
+        "low": 3
+      },
+      "updated_at": "2026-12-13T10:24:57.204Z",
+      "dirty": true
+    },
+    {
+      "id": "99fd49a1-9da0-445b-a019-f06d312066fe",
+      "type": "product",
+      "data": {
+        "name": "TV mount -Big",
+        "buy": 350,
+        "sell": 550,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:13:09.287Z",
+      "dirty": true
+    },
+    {
+      "id": "9bb6d297-1df6-4365-82f2-d3c7e4f236d6",
+      "type": "product",
+      "data": {
+        "name": "Bulb hold-small round",
+        "buy": 30,
+        "sell": 70,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:37:49.850Z",
+      "dirty": true
+    },
+    {
+      "id": "9c175c02-95fe-440d-8e2c-07cfb997a9de",
+      "type": "sale",
+      "data": {
+        "productId": "63401a09-0e14-46ab-945a-30c4b330fa2c",
+        "productName": "RJ45",
+        "qty": 1,
+        "price": 95,
+        "cost": 5,
+        "total": 95,
+        "profit": 90,
+        "payment": "Cash",
+        "date": "2026-12-12",
+        "created": "2026-12-13T12:09:10.781Z"
+      },
+      "updated_at": "2026-12-13T12:16:27.604Z",
+      "dirty": true
+    },
+    {
+      "id": "9c9f0977-2516-4ecb-9d77-74a48d64a418",
+      "type": "product",
+      "data": {
+        "name": "Bulb Rotating color",
+        "buy": 170,
+        "sell": 350,
+        "qty": 1,
+        "low": 0
+      },
+      "updated_at": "2026-12-13T09:30:53.351Z",
+      "dirty": true
+    },
+    {
+      "id": "9d9f9bf1-ccae-4c6f-9b46-d921510f7ae8",
+      "type": "product",
+      "data": {
+        "name": "Bulb hold-medium",
+        "buy": 40,
+        "sell": 80,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:36:57.756Z",
+      "dirty": true
+    },
+    {
+      "id": "9e34a4f6-f9b6-44c8-8795-423f7532699c",
+      "type": "sale",
+      "data": {
+        "productId": "156ee9b2-3e0c-4130-9518-f376b525d676",
+        "productName": "Burner -Ogaz/primax",
+        "qty": 1,
+        "price": 200,
+        "cost": 100,
+        "total": 200,
+        "profit": 100,
+        "payment": "M-Pesa",
+        "date": "2026-12-13",
+        "created": "2026-12-13T11:32:34.608Z"
+      },
+      "updated_at": "2026-12-13T11:32:34.609Z",
+      "dirty": true
+    },
+    {
+      "id": "9ff40d92-df02-4b2e-9c3a-b886c1d2d13d",
+      "type": "product",
+      "data": {
+        "name": "Extension Bab -Astra",
+        "buy": 230,
+        "sell": 450,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:49:18.819Z",
+      "dirty": true
+    },
+    {
+      "id": "a0bedd7a-7478-43b0-ab87-0156ff6abc8a",
+      "type": "product",
+      "data": {
+        "name": "Earpods -pro 5 white",
+        "buy": 250,
+        "sell": 400,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T12:13:02.971Z",
+      "dirty": true
+    },
+    {
+      "id": "a1f81a5f-20c0-4871-9be1-d75a549aa5c5",
+      "type": "purchase",
+      "data": {
+        "productName": "Cover Fancy",
+        "qty": 2,
+        "buy": 130,
+        "total": 260,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T11:41:46.304Z",
+      "dirty": true
+    },
+    {
+      "id": "a29a6777-e9a0-4e2d-8a46-ff4b3645dc02",
+      "type": "product",
+      "data": {
+        "name": "Flash Disk-2GB",
+        "buy": 260,
+        "sell": 450,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:05:26.564Z",
+      "dirty": true
+    },
+    {
+      "id": "a33df9f9-698d-4411-82bc-4d12cc980d6c",
+      "type": "sale",
+      "data": {
+        "productId": "a73c85c5-4862-4022-9389-da471b8f0ed6",
+        "productName": "Single socket",
+        "qty": 1,
+        "price": 160,
+        "cost": 80,
+        "total": 160,
+        "profit": 80,
+        "payment": "M-Pesa",
+        "date": "2026-12-10",
+        "created": "2026-12-13T11:56:51.217Z"
+      },
+      "updated_at": "2026-12-13T11:56:51.217Z",
+      "dirty": true
+    },
+    {
+      "id": "a3992450-6694-4a5d-b7d3-700b5368d8e1",
+      "type": "product",
+      "data": {
+        "name": "Battery -AA",
+        "buy": 10,
+        "sell": 50,
+        "qty": 29,
+        "low": 10
+      },
+      "updated_at": "2026-12-13T09:24:44.472Z",
+      "dirty": true
+    },
+    {
+      "id": "a3995895-747a-43a1-9e84-29ffdcfe2775",
+      "type": "product",
+      "data": {
+        "name": "Car Charger -38W",
+        "buy": 250,
+        "sell": 450,
+        "qty": 1,
+        "low": 0
+      },
+      "updated_at": "2026-12-13T09:18:49.047Z",
+      "dirty": true
+    },
+    {
+      "id": "a505824d-93e8-4450-9d13-ee5005bf5d69",
+      "type": "product",
+      "data": {
+        "name": "Phone pin",
+        "buy": 10,
+        "sell": 20,
+        "qty": 5,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T10:26:00.621Z",
+      "dirty": true
+    },
+    {
+      "id": "a73c85c5-4862-4022-9389-da471b8f0ed6",
+      "type": "product",
+      "data": {
+        "name": "Single socket",
+        "buy": 80,
+        "sell": 160,
+        "qty": 0,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T11:56:51.165Z",
+      "dirty": true
+    },
+    {
+      "id": "a9d32a02-a899-4519-801c-6eec0a68a65b",
+      "type": "expense",
+      "data": {
+        "name": "Water",
+        "amount": 20,
+        "date": "2026-12-13",
+        "note": ""
+      },
+      "updated_at": "2026-12-13T10:35:20.478Z",
+      "dirty": true
+    },
+    {
+      "id": "ae0cee24-126a-4b91-bdb2-88d28f941ea8",
+      "type": "product",
+      "data": {
+        "name": "Padlock Yongei small",
+        "buy": 70,
+        "sell": 150,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:00:07.647Z",
+      "dirty": true
+    },
+    {
+      "id": "ae2d8c99-b6ce-412c-b3a4-34574ecec946",
+      "type": "product",
+      "data": {
+        "name": "Earphone -Ofia",
+        "buy": 90,
+        "sell": 200,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:19:34.573Z",
+      "dirty": true
+    },
+    {
+      "id": "ae80cfd3-8d83-4013-9cfd-c039d601a67b",
+      "type": "expense",
+      "data": {
+        "name": "Food & Drinks",
+        "amount": 539,
+        "date": "2026-12-08",
+        "note": "Ratish"
+      },
+      "updated_at": "2026-12-13T13:25:53.259Z",
+      "dirty": true
+    },
+    {
+      "id": "af2b3131-3e41-4ca4-be3b-b17e8f24e25a",
+      "type": "product",
+      "data": {
+        "name": "Power cable-Deskpot",
+        "buy": 100,
+        "sell": 250,
+        "qty": 1,
+        "low": 0
+      },
+      "updated_at": "2026-12-13T09:15:13.327Z",
+      "dirty": true
+    },
+    {
+      "id": "b2ee5ac9-795a-401f-b95e-5f5c8853432b",
+      "type": "product",
+      "data": {
+        "name": "VGA CABLE",
+        "buy": 100,
+        "sell": 250,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:17:07.264Z",
+      "dirty": true
+    },
+    {
+      "id": "b489bf07-b964-441a-85cf-49ba5b1ffec3",
+      "type": "product",
+      "data": {
+        "name": "Cable normal -slow",
+        "buy": 30,
+        "sell": 100,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:01:53.870Z",
+      "dirty": true
+    },
+    {
+      "id": "b6a805ae-cde3-4ce4-ab8e-4cbc2632aadc",
+      "type": "product",
+      "data": {
+        "name": "Padlock stellar 50mm",
+        "buy": 260,
+        "sell": 450,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:57:13.427Z",
+      "dirty": true
+    },
+    {
+      "id": "b770e35b-3ab0-44d0-be99-61df64a6b09c",
+      "type": "product",
+      "data": {
+        "name": "Neck Headset-G32",
+        "buy": 190,
+        "sell": 350,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:42:18.181Z",
+      "dirty": true
+    },
+    {
+      "id": "b8581e2d-1e64-4bae-8277-49fa41e7a359",
+      "type": "sale",
+      "data": {
+        "productId": "bb6fbfc2-1795-48d3-85c1-750933ddf396",
+        "productName": "Padlock Yongei Medium",
+        "qty": 2,
+        "price": 0,
+        "cost": 100,
+        "total": 0,
+        "profit": -200,
+        "payment": "Cash",
+        "date": "2026-12-10",
+        "created": "2026-12-13T11:59:17.744Z"
+      },
+      "updated_at": "2026-12-13T12:56:37.748Z",
+      "dirty": true
+    },
+    {
+      "id": "b8d8c8e9-111d-4b6e-bad1-59011d1a87a2",
+      "type": "product",
+      "data": {
+        "name": "Bulb - color 2 in 1",
+        "buy": 60,
+        "sell": 150,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:29:42.309Z",
+      "dirty": true
+    },
+    {
+      "id": "b8f5ce77-30c9-4102-aeca-0ed54a5052e2",
+      "type": "product",
+      "data": {
+        "name": "Surge protector -Tv guard",
+        "buy": 350,
+        "sell": 500,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:53:14.067Z",
+      "dirty": true
+    },
+    {
+      "id": "b91d8752-2a9a-44ca-b2d4-fb0f7f56b06f",
+      "type": "purchase",
+      "data": {
+        "productName": "Top plug-Black",
+        "qty": 1,
+        "buy": 50,
+        "total": 50,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T11:53:39.623Z",
+      "dirty": true
+    },
+    {
+      "id": "b945700b-4239-469b-8a69-ee4361faa477",
+      "type": "product",
+      "data": {
+        "name": "Super glue -big",
+        "buy": 20,
+        "sell": 50,
+        "qty": 11,
+        "low": 5
+      },
+      "updated_at": "2026-12-13T10:20:07.243Z",
+      "dirty": true
+    },
+    {
+      "id": "b9613d63-6401-4d9b-9e9d-70a744250c8f",
+      "type": "sale",
+      "data": {
+        "productId": "403f0fb2-b412-4695-b06c-d4539d44829d",
+        "productName": "Audio cables",
+        "qty": 1,
+        "price": 100,
+        "cost": 30,
+        "total": 100,
+        "profit": 70,
+        "payment": "M-Pesa",
+        "date": "2026-12-01",
+        "created": "2026-12-13T11:34:57.025Z"
+      },
+      "updated_at": "2026-12-13T11:34:57.025Z",
+      "dirty": true
+    },
+    {
+      "id": "b9796a4d-1dc7-482b-b36d-79d2d9fef79b",
+      "type": "sale",
+      "data": {
+        "productId": "da287bd4-c95b-46bc-868e-88b98c87f065",
+        "productName": "Padlock Black/orange -Big",
+        "qty": 1,
+        "price": 200,
+        "cost": 100,
+        "total": 200,
+        "profit": 100,
+        "payment": "M-Pesa",
+        "date": "2026-12-13",
+        "created": "2026-12-13T11:31:18.711Z"
+      },
+      "updated_at": "2026-12-13T11:31:18.713Z",
+      "dirty": true
+    },
+    {
+      "id": "baaf7d85-8e68-456d-bdf8-5b4bdb58707f",
+      "type": "product",
+      "data": {
+        "name": "Water Heater -small",
+        "buy": 100,
+        "sell": 200,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:51:25.193Z",
+      "dirty": true
+    },
+    {
+      "id": "baeeccc8-147e-471c-a154-252674025f97",
+      "type": "sale",
+      "data": {
+        "productId": "4469d264-77c6-4639-a4b0-27f170f275cf",
+        "productName": "Screen protector- OG Glass",
+        "qty": 1,
+        "price": 100,
+        "cost": 20,
+        "total": 100,
+        "profit": 80,
+        "payment": "M-Pesa",
+        "date": "2026-12-13",
+        "created": "2026-12-13T14:24:34.841Z"
+      },
+      "updated_at": "2026-12-13T14:24:34.841Z",
+      "dirty": true
+    },
+    {
+      "id": "bb6fbfc2-1795-48d3-85c1-750933ddf396",
+      "type": "product",
+      "data": {
+        "name": "Padlock Yongei Medium",
+        "buy": 100,
+        "sell": 200,
+        "qty": 0,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T12:56:37.723Z",
+      "dirty": true
+    },
+    {
+      "id": "bb798c56-d34e-4aad-b24a-f1786d4c99e3",
+      "type": "sale",
+      "data": {
+        "productId": "669ed65f-2ee8-4627-9d95-08b461ee2f45",
+        "productName": "Header -GMA",
+        "qty": 1,
+        "price": 300,
+        "cost": 150,
+        "total": 300,
+        "profit": 150,
+        "payment": "Cash",
+        "date": "2026-12-12",
+        "created": "2026-12-13T12:02:31.625Z"
+      },
+      "updated_at": "2026-12-13T12:02:31.625Z",
+      "dirty": true
+    },
+    {
+      "id": "bbdb637f-bff7-4666-a90d-bf1fea4e0433",
+      "type": "product",
+      "data": {
+        "name": "Tv Aerial-Gotv",
+        "buy": 320,
+        "sell": 550,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:14:13.230Z",
+      "dirty": true
+    },
+    {
+      "id": "c028008f-7121-45df-a2f7-416acf7724df",
+      "type": "sale",
+      "data": {
+        "productId": "09e7ad76-1558-4bdc-9f6d-93f4c0170f84",
+        "productName": "Phone bid ring -key holder",
+        "qty": 1,
+        "price": 100,
+        "cost": 50,
+        "total": 100,
+        "profit": 50,
+        "payment": "M-Pesa",
+        "date": "2026-12-12",
+        "created": "2026-12-13T12:10:48.844Z"
+      },
+      "updated_at": "2026-12-13T12:10:48.844Z",
+      "dirty": true
+    },
+    {
+      "id": "c63c45f4-928b-4c78-8a39-108392f8e131",
+      "type": "product",
+      "data": {
+        "name": "Charger GMA-PD120/PDUSB",
+        "buy": 200,
+        "sell": 450,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T12:03:30.796Z",
+      "dirty": true
+    },
+    {
+      "id": "c6cd9ca4-9db3-48b4-9d50-66c3dc7aec26",
+      "type": "product",
+      "data": {
+        "name": "Bulb color -3n1",
+        "buy": 100,
+        "sell": 200,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:30:27.257Z",
+      "dirty": true
+    },
+    {
+      "id": "c781a1b7-0447-4abf-a31d-4a8bea6fc113",
+      "type": "product",
+      "data": {
+        "name": "Neck Headset-M54",
+        "buy": 350,
+        "sell": 650,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:43:31.842Z",
+      "dirty": true
+    },
+    {
+      "id": "c7d87e57-5b96-4bc5-93e6-6e606d6ac8ee",
+      "type": "purchase",
+      "data": {
+        "productName": "Ethernet cable",
+        "qty": 9,
+        "buy": 20,
+        "total": 180,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T12:07:44.693Z",
+      "dirty": true
+    },
+    {
+      "id": "c7eccf8c-be19-4753-bf49-349b917f3d83",
+      "type": "sale",
+      "data": {
+        "productId": "30e17a6e-293a-408a-b2be-05b57d1288eb",
+        "productName": "Earpod -pro 3 color",
+        "qty": 1,
+        "price": 360,
+        "cost": 200,
+        "total": 360,
+        "profit": 160,
+        "payment": "Cash",
+        "date": "2026-12-12",
+        "created": "2026-12-13T12:13:50.315Z"
+      },
+      "updated_at": "2026-12-13T12:13:50.315Z",
+      "dirty": true
+    },
+    {
+      "id": "ca70290c-39e7-4261-aab6-7d4389bae338",
+      "type": "product",
+      "data": {
+        "name": "Ethernet cable",
+        "buy": 20,
+        "sell": 30,
+        "qty": 6,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T12:08:05.969Z",
+      "dirty": true
+    },
+    {
+      "id": "cbaef2f9-d1f2-4bba-9006-f1aaa977abb1",
+      "type": "product",
+      "data": {
+        "name": "Socket breaker -single pole",
+        "buy": 110,
+        "sell": 250,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:35:06.301Z",
+      "dirty": true
+    },
+    {
+      "id": "cdd46fee-e033-478c-909f-783986a07ad7",
+      "type": "product",
+      "data": {
+        "name": "Water Heater -Big",
+        "buy": 160,
+        "sell": 300,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:52:18.509Z",
+      "dirty": true
+    },
+    {
+      "id": "d1967f89-a81c-4539-a233-a374af9c6393",
+      "type": "product",
+      "data": {
+        "name": "Cable -C to C fast",
+        "buy": 100,
+        "sell": 250,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:58:39.460Z",
+      "dirty": true
+    },
+    {
+      "id": "d19d3913-7373-4a91-b8d8-4ac70f2525f4",
+      "type": "product",
+      "data": {
+        "name": "Bluetooth speaker-Mini BT",
+        "buy": 250,
+        "sell": 450,
+        "qty": 1,
+        "low": 0
+      },
+      "updated_at": "2026-12-13T08:41:23.123Z",
+      "dirty": true
+    },
+    {
+      "id": "d1a51d4c-cdd8-4c94-a6c8-e28e6f725351",
+      "type": "product",
+      "data": {
+        "name": "Cover Fancy",
+        "buy": 130,
+        "sell": 350,
+        "qty": 8,
+        "low": 5
+      },
+      "updated_at": "2026-12-13T11:44:18.401Z",
+      "dirty": true
+    },
+    {
+      "id": "d30086ba-a1c3-4e6a-b634-27ee2ee969c8",
+      "type": "product",
+      "data": {
+        "name": "Tester",
+        "buy": 30,
+        "sell": 100,
+        "qty": 4,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T10:25:25.938Z",
+      "dirty": true
+    },
+    {
+      "id": "d6128eae-b836-4f90-a1c3-f65ad210fbe7",
+      "type": "sale",
+      "data": {
+        "productId": "ff0599f1-bb5c-46c0-a2c8-458d8d303a4e",
+        "productName": "Cover silicon -Silicon",
+        "qty": 3,
+        "price": 200,
+        "cost": 50,
+        "total": 600,
+        "profit": 450,
+        "payment": "M-Pesa",
+        "date": "2026-12-03",
+        "created": "2026-12-13T11:46:19.382Z"
+      },
+      "updated_at": "2026-12-13T11:46:19.382Z",
+      "dirty": true
+    },
+    {
+      "id": "d888d786-7af4-4707-a52b-6548b2f64704",
+      "type": "product",
+      "data": {
+        "name": "Bulb-7w normal",
+        "buy": 60,
+        "sell": 120,
+        "qty": 0,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T09:26:22.303Z",
+      "dirty": true
+    },
+    {
+      "id": "d890ec66-471a-4c21-a84a-083515845059",
+      "type": "product",
+      "data": {
+        "name": "Gas regulator -Pac",
+        "buy": 220,
+        "sell": 380,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:09:31.869Z",
+      "dirty": true
+    },
+    {
+      "id": "d925d28a-ab60-4c66-aec3-f77d751b4cbb",
+      "type": "product",
+      "data": {
+        "name": "Double socket plug- white",
+        "buy": 40,
+        "sell": 80,
+        "qty": 3,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:41:33.517Z",
+      "dirty": true
+    },
+    {
+      "id": "da287bd4-c95b-46bc-868e-88b98c87f065",
+      "type": "product",
+      "data": {
+        "name": "Padlock Black/orange -Big",
+        "buy": 100,
+        "sell": 200,
+        "qty": 6,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T11:31:18.650Z",
+      "dirty": true
+    },
+    {
+      "id": "db5aa3d3-d431-41b3-b31b-1964b8d023f4",
+      "type": "product",
+      "data": {
+        "name": "Double socket",
+        "buy": 150,
+        "sell": 320,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T12:00:24.541Z",
+      "dirty": true
+    },
+    {
+      "id": "e873ba39-cd1e-49e2-a864-60e6bad33985",
+      "type": "sale",
+      "data": {
+        "productId": "24ab250b-0057-4733-b517-0f68ebf6088f",
+        "productName": "Top plug -white",
+        "qty": 1,
+        "price": 100,
+        "cost": 30,
+        "total": 100,
+        "profit": 70,
+        "payment": "M-Pesa",
+        "date": "2026-12-03",
+        "created": "2026-12-13T11:54:37.414Z"
+      },
+      "updated_at": "2026-12-13T11:54:37.414Z",
+      "dirty": true
+    },
+    {
+      "id": "ec9ba5ac-c223-4635-a959-093fd3d33646",
+      "type": "purchase",
+      "data": {
+        "productName": "Cable Normal",
+        "qty": 1,
+        "buy": 50,
+        "total": 50,
+        "note": "",
+        "date": "2026-12-13"
+      },
+      "updated_at": "2026-12-13T11:50:44.791Z",
+      "dirty": true
+    },
+    {
+      "id": "eecf514a-4587-4053-b04e-f3124c3e1077",
+      "type": "sale",
+      "data": {
+        "productId": "4469d264-77c6-4639-a4b0-27f170f275cf",
+        "productName": "Screen protector- OG Glass",
+        "qty": 1,
+        "price": 150,
+        "cost": 20,
+        "total": 150,
+        "profit": 130,
+        "payment": "M-Pesa",
+        "date": "2026-12-05",
+        "created": "2026-12-13T11:49:25.933Z"
+      },
+      "updated_at": "2026-12-13T11:49:25.937Z",
+      "dirty": true
+    },
+    {
+      "id": "f1a7d751-e2e3-4a1f-b133-e4c7a0005c7a",
+      "type": "sale",
+      "data": {
+        "productId": "c63c45f4-928b-4c78-8a39-108392f8e131",
+        "productName": "Charger GMA-PD120/PDUSB",
+        "qty": 1,
+        "price": 350,
+        "cost": 200,
+        "total": 350,
+        "profit": 150,
+        "payment": "M-Pesa",
+        "date": "2026-12-10",
+        "created": "2026-12-13T12:03:12.861Z"
+      },
+      "updated_at": "2026-12-13T12:03:12.861Z",
+      "dirty": true
+    },
+    {
+      "id": "f1c0b9db-00a2-4889-a488-c10cc808ba6e",
+      "type": "product",
+      "data": {
+        "name": "Extension Higtop - small",
+        "buy": 180,
+        "sell": 300,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:46:32.646Z",
+      "dirty": true
+    },
+    {
+      "id": "f249a62a-bb08-44f0-b36b-4b12eda5ee77",
+      "type": "product",
+      "data": {
+        "name": "Gas regulator-Linelix",
+        "buy": 550,
+        "sell": 750,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T10:08:14.163Z",
+      "dirty": true
+    },
+    {
+      "id": "f28091bb-cdfd-4afc-8b43-f3ba3517fd98",
+      "type": "product",
+      "data": {
+        "name": "Flash Disk-8GB",
+        "buy": 350,
+        "sell": 750,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:04:37.046Z",
+      "dirty": true
+    },
+    {
+      "id": "f2a6db6b-3977-46ea-9049-52247947c59c",
+      "type": "product",
+      "data": {
+        "name": "Cable 2 in 1-C lighting",
+        "buy": 200,
+        "sell": 350,
+        "qty": 1,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:00:06.527Z",
+      "dirty": true
+    },
+    {
+      "id": "f678d5af-1f79-4ee1-b72f-e6d07d5f9338",
+      "type": "product",
+      "data": {
+        "name": "1 Gang",
+        "buy": 60,
+        "sell": 100,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:42:02.453Z",
+      "dirty": true
+    },
+    {
+      "id": "f6952378-bc0b-4e9c-bf16-41b43bb18089",
+      "type": "product",
+      "data": {
+        "name": "Charger -GMA small",
+        "buy": 120,
+        "sell": 300,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T08:51:17.704Z",
+      "dirty": true
+    },
+    {
+      "id": "f7ef8600-a0b3-43d7-9307-6c4347ce664c",
+      "type": "product",
+      "data": {
+        "name": "Bulb -7w normal",
+        "buy": 60,
+        "sell": 120,
+        "qty": 5,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T09:26:59.755Z",
+      "dirty": true
+    },
+    {
+      "id": "fc2d59c1-5bdc-4977-89a0-67472d30dbc0",
+      "type": "product",
+      "data": {
+        "name": "Wire red",
+        "buy": 10,
+        "sell": 20,
+        "qty": 20,
+        "low": 3
+      },
+      "updated_at": "2026-12-13T10:15:51.156Z",
+      "dirty": true
+    },
+    {
+      "id": "fe49d24f-5e18-4521-8793-9138b9ab572b",
+      "type": "product",
+      "data": {
+        "name": "Bulb -9w normal",
+        "buy": 70,
+        "sell": 150,
+        "qty": 4,
+        "low": 2
+      },
+      "updated_at": "2026-12-13T09:27:36.981Z",
+      "dirty": true
+    },
+    {
+      "id": "ff0599f1-bb5c-46c0-a2c8-458d8d303a4e",
+      "type": "product",
+      "data": {
+        "name": "Cover silicon -Silicon",
+        "buy": 50,
+        "sell": 200,
+        "qty": 24,
+        "low": 5
+      },
+      "updated_at": "2026-12-13T15:30:13.352Z",
+      "dirty": true
+    },
+    {
+      "id": "ff389681-e2c4-4e17-b939-44cf686a6624",
+      "type": "product",
+      "data": {
+        "name": "Power cable -radio 2pin",
+        "buy": 40,
+        "sell": 200,
+        "qty": 2,
+        "low": 1
+      },
+      "updated_at": "2026-12-13T09:15:50.395Z",
+      "dirty": true
+    }
+  ]
+}

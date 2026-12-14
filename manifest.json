@@ -1,0 +1,18 @@
+{
+  "name": "GSTAR ELECTRONICS Shop Management",
+  "short_name": "GSTAR Shop",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#111111",
+  "description": "Offline-first shop management for GSTAR ELECTRONICS",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

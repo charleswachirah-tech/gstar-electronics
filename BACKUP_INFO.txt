@@ -1,0 +1,11 @@
+GSTAR ELECTRONICS — INCLUDED BACKUP
+Backup timestamp: 2026-12-13T22:27:31.703Z
+Records included: 175
+Products: 125
+Sales: 31
+Stock purchases: 17
+Expenses: 2
+
+On a fresh install, these records load automatically from gstar-initial-data.json.
+If local app records already exist, they are preserved and the bundled backup is not imported.
+A separate manual restore file is also included: gstar-backup-2026-12-13.json
